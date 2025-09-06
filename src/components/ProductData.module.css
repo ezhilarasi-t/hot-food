@@ -1,0 +1,23 @@
+.addtocartbutton {
+  background-color: orange;
+
+  color: black;
+
+  padding: 7px;
+
+  border-radius: 10px;
+
+  size: inherit;
+}
+
+.addtocartbutton:hover {
+  background-color: rgb(4, 214, 214);
+}
+
+.addtocartbutton:active {
+  transform: translateY(2px);
+}
+
+.namefont {
+  font-family: Comic Sans MS;
+}
